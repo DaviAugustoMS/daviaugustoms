@@ -16,17 +16,12 @@ Currently at **Starbem**, a Brazilian healthtech focused on corporate health and
 - 📱 Production mobile apps with React Native & Expo
 - 🧩 APIs and services with Node.js, NestJS and Go
 - 🧪 Focus on testing, observability and clear API contracts
-- 🛠️ Side projects: a macOS cleanup app (CleanDLEC) and developer tooling
+- 🛠️ Side projects: macOS apps and developer tooling
 
 ## Tech stack
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,nestjs,go,python,graphql,postgres,redis,docker&perline=11"/>
 </p>
-
-## Featured
-| Project | Description |
-|---|---|
-| [cleandlec-releases](https://github.com/DaviAugustoMS/cleandlec-releases) | Releases and update feed for CleanDLEC, a macOS cleanup app |
 
 ## Contact
 The best way to reach me is [LinkedIn](https://www.linkedin.com/in/davi-augusto-ms51a65916b/).
